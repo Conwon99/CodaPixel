@@ -32,6 +32,11 @@
   status = 301
 
 [[redirects]]
+  from = "/web-design"
+  to = "/services/websites/"
+  status = 301
+
+[[redirects]]
   from = "/gallery"
   to = "/case-studies"
   status = 301

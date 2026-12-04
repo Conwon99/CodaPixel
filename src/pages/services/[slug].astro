@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Section from '../../components/site/Section.astro';
 import PageHero from '../../components/site/PageHero.astro';
+import PortfolioGrid from '../../components/site/PortfolioGrid.astro';
 import { servicePages, caseStudies, work } from '../../content/site';
 import { serviceExtras } from '../../content/serviceExtras';
 export function getStaticPaths() { return servicePages.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
@@ -48,6 +49,7 @@ const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-
       </aside>
     </div>
   </section>
+  {s.slug === 'websites' && <PortfolioGrid />}
   <section class="cx-sec cx-grey">
     <div class="cx-wrap">
       <div class="cx-head"><div><div class="cx-eb">Our process</div><h2 class="cx-h2">How We Get You Results</h2></div></div>

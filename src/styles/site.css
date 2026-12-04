@@ -483,7 +483,7 @@ html{scroll-padding-top:84px}
 .cx-pfph b{font-size:24px;letter-spacing:-.03em}
 .cx-pfph small{color:#9fb4d6;font-size:14px}
 .cx-pfbody{padding:20px 22px 22px;display:grid;gap:6px;flex:1;align-content:start}
-.cx-pfbody h2{font-size:21px;letter-spacing:-.03em;font-weight:600;margin:0;color:var(--cx-ink)}
+.cx-pfbody h3{font-size:21px;letter-spacing:-.03em;font-weight:600;margin:0;color:var(--cx-ink)}
 .cx-pfbody>small{color:var(--cx-mute);font-size:13px;text-transform:uppercase;font-weight:500}
 .cx-pfstats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 8px}
 .cx-pfstats div{background:var(--cx-cream,#FFFFF7);border:1px solid var(--cx-light);border-radius:12px;padding:12px 14px;display:grid}
