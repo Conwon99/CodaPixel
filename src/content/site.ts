@@ -14,7 +14,23 @@ export const steps = [
   { title: 'Track', text: 'Enquiries land in Leadzap and you get a monthly report on leads and rankings.', tags: ['Leadzap', 'Monthly report'] },
 ];
 
-// leads: all-time Leadzap leads (spam excluded). Snapshot 27 Nov 2026.
+// Every live client site, with Leadzap figures (snapshot 4 Dec 2026).
+// leads: all-time leads (forms + calls, spam/duplicates excluded).
+// visits: visits from Google search since tracking began.
+export const portfolio = [
+  { name: "Jimbo's Exterior Cleaning", trade: 'Exterior cleaning', place: 'Irvine', url: 'https://jimboscleaning.com', image: '/Portfolio/live/jimbos.webp', leads: 147, visits: 798, caseStudy: '/case-studies/jimbos-exterior-cleaning/' },
+  { name: 'Ayrshire Fencing Group', trade: 'Fencing', place: 'Ayrshire', url: 'https://ayrshirefencinggroup.com', image: '/Portfolio/live/ayrshire-fencing.webp', leads: 91, visits: 517 },
+  { name: 'Double O Detailing', trade: 'Car detailing', place: 'Killearn', url: 'https://doubleodetailing.co.uk', image: '/Portfolio/live/double-o.webp', leads: 52, visits: 871 },
+  { name: 'EK Power Washing', trade: 'Exterior cleaning', place: 'East Kilbride', url: 'https://ekpowerwashing.co.uk', image: '/Portfolio/live/ek-power-washing.webp', leads: 51, visits: 157, caseStudy: '/case-studies/ek-power-washing/' },
+  { name: 'RB Joinery', trade: 'Joinery', place: 'Kilmarnock', url: 'https://rbjoinery.com', image: '/Portfolio/live/rb-joinery.webp', leads: 48, visits: 587, caseStudy: '/case-studies/rb-joinery/' },
+  { name: "Christie's Exterior Cleaning", trade: 'Gutter & roof cleaning', place: 'Midlothian', url: 'https://christiegutteringservice.com', image: '/Portfolio/live/christies.webp', leads: 42, visits: 149, caseStudy: '/case-studies/christies-exterior-cleaning/' },
+  { name: 'Dirty Deeds Ayrshire', trade: 'Exterior cleaning', place: 'Ayrshire', url: 'https://dirtydeedsayrshire.co.uk', image: '', leads: 33, visits: 152 },
+  { name: 'Cutting Edge Landscaping', trade: 'Landscaping', place: 'Perth', url: 'https://cuttingedgelandscapingperth.co.uk', image: '/Portfolio/live/cutting-edge.webp', leads: 24, visits: 160 },
+  { name: 'Remi Roofing Solutions', trade: 'Roofing', place: 'Kilmarnock', url: 'https://remiroofingsolutions.co.uk', image: '/Portfolio/live/remi-roofing.webp', leads: 21, visits: 186 },
+  { name: 'Anderson Roofing & Building', trade: 'Roofing', place: 'Falkirk', url: 'https://anderson-roofing.co.uk', image: '', leads: 18, visits: 128, caseStudy: '/case-studies/anderson-roofing/' },
+  { name: "Craig's Crystal Clean", trade: 'Exterior cleaning', place: 'Irvine', url: 'https://craigscrystalclean.co.uk', image: '', leads: 9, visits: 101 },
+];
+
 export const work = [
   { name: "Jimbo's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/jimbos.webp', href: '/case-studies/jimbos-exterior-cleaning/' , leads: 144 },
   { name: 'Ayrshire Fencing Group', tags: 'Website · Local SEO', image: '/Portfolio/live/ayrshire-fencing.webp' , leads: 100 },
