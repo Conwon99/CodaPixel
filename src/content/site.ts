@@ -173,7 +173,7 @@ export const caseDetails = {
   },
   'ek-power-washing': {
     name: 'EK Power Washing', h1: '32 Enquiries In 7 Weeks From A New Website.', url: 'https://ekpowerwashing.co.uk', urlLabel: 'ekpowerwashing.co.uk',
-    lead: 'How an East Kilbride exterior cleaner turned a new website into 32 tracked enquiries in seven weeks, with more than a third of Google visitors getting in touch.',
+    lead: 'How an East Kilbride exterior cleaner turned a new website into 32 tracked enquiries in seven weeks.',
     image: '/Portfolio/live/ek-power-washing.webp', leadsFor: 'EK Power Washing',
     meta: [['Client', 'EK Power Washing'], ['Location', 'East Kilbride'], ['Trade', 'Exterior cleaning'], ['Services', 'Website · Local SEO']],
     stats: [['32', 'Enquiries in 7 weeks'], ['#1', 'On Google Maps for artificial grass cleaning']],
