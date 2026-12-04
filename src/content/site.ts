@@ -131,7 +131,7 @@ export const clientLogos = [
 // ===== Service pages =====
 export const servicePages = [
   {
-    slug: 'websites', n: '01', title: 'Websites', h1: 'Websites That Turn Visitors Into Enquiries.',
+    slug: 'websites', n: '01', title: 'Websites', h1: 'Websites That Turn Visitors Into Enquiries.', hl: 'Enquiries',
     lead: 'Fast, mobile-first websites for trade businesses, with a free demo before you pay a penny.',
     image: '/Portfolio/live/rb-joinery.webp',
     intro: 'Most trade websites look fine but never ring the phone. We build sites around one job: turning a local search into a call or a quote request. Clear services, real photos of your work, reviews front and centre, and a quote form on every page.',
@@ -141,7 +141,7 @@ export const servicePages = [
     seoDesc: 'Fast, mobile-first websites for Scottish trade businesses, built to turn visitors into enquiries. Free demo before you pay.',
   },
   {
-    slug: 'local-seo', n: '02', title: 'Local SEO', h1: 'Get Found First When Locals Search.',
+    slug: 'local-seo', n: '02', title: 'Local SEO', h1: 'Get Found First When Locals Search.', hl: 'Found First',
     lead: 'Show up on Google Maps and Google search when locals look for your trade.',
     image: '/case-studies/jimbos-mappack.webp', imageCaption: ['Jimbo\'s on Google Maps for "gutter cleaning"', 'Each dot is a spot around Irvine. The number is where Jimbo\'s appears when someone searches from there. Every dot is a 1: top of the list.'],
     intro: 'When someone searches "joiner near me" or "gutter cleaning Irvine", they are ready to book. Local SEO puts you in front of them, in the map pack and the organic results, across the whole area you cover.',
@@ -151,7 +151,7 @@ export const servicePages = [
     seoDesc: 'Rank in Google Maps and organic search for the local searches that bring in work. Google Business Profile, service pages and reviews.',
   },
   {
-    slug: 'meta-ads', n: '03', title: 'Meta Ads', h1: 'Facebook And Instagram Ads That Bring In Jobs.',
+    slug: 'meta-ads', n: '03', title: 'Meta Ads', h1: 'Facebook And Instagram Ads That Bring In Jobs.', hl: 'Jobs',
     lead: 'Put your work in front of local homeowners and bring in enquiries within days.',
     image: '/Portfolio/live/ek-power-washing.webp',
     intro: 'SEO takes months to build. Meta Ads can fill the diary this week. We run Facebook and Instagram campaigns aimed at homeowners in the areas you cover, using your real before-and-after work.',
@@ -161,7 +161,7 @@ export const servicePages = [
     seoDesc: 'Facebook and Instagram ads for Scottish trade businesses, built to bring in enquiries fast, with every lead tracked.',
   },
   {
-    slug: 'google-ads', n: '04', title: 'Google Ads', h1: 'Be At The Top Of Google When Customers Are Ready.',
+    slug: 'google-ads', n: '04', title: 'Google Ads', h1: 'Be At The Top Of Google When Customers Are Ready.', hl: 'Top Of Google',
     lead: 'Search campaigns and landing pages for the moment someone needs your trade.',
     image: '/Portfolio/live/christies.webp',
     intro: 'Google Ads puts you above the results for searches like "roof repair Kilmarnock" the moment someone needs it. It is the fastest way to win high-intent jobs while your SEO builds.',
