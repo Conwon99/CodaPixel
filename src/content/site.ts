@@ -14,16 +14,16 @@ export const steps = [
   { title: 'Track', text: 'Enquiries land in Leadzap and you get a monthly report on leads and rankings.', tags: ['Leadzap', 'Monthly report'] },
 ];
 
-// leads: all-time Leadzap leads (spam excluded); conv: leads ÷ Google visits, last 90 days. Snapshot 27 Nov 2026.
+// leads: all-time Leadzap leads (spam excluded). Snapshot 27 Nov 2026.
 export const work = [
-  { name: "Jimbo's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/jimbos.webp', href: '/case-studies/jimbos-exterior-cleaning/' , leads: 144, conv: 18 },
-  { name: 'Ayrshire Fencing Group', tags: 'Website · Local SEO', image: '/Portfolio/live/ayrshire-fencing.webp' , leads: 100, conv: 31 },
-  { name: 'RB Joinery', tags: 'Website · Local SEO', image: '/Portfolio/live/rb-joinery.webp', href: '/case-studies/rb-joinery/' , leads: 50, conv: 9 },
-  { name: 'Double O Detailing', tags: 'Website · SEO audit', image: '/Portfolio/live/double-o.webp' , leads: 52, conv: 4 },
-  { name: 'EK Power Washing', tags: 'Website · Local SEO', image: '/Portfolio/live/ek-power-washing.webp', href: '/case-studies/ek-power-washing/' , leads: 36, conv: 37 },
-  { name: "Christie's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/christies.webp', href: '/case-studies/christies-exterior-cleaning/' , leads: 21, conv: 15 },
-  { name: 'Cutting Edge Landscaping', tags: 'Website', image: '/Portfolio/live/cutting-edge.webp' , leads: 36, conv: 29 },
-  { name: 'Remi Roofing Solutions', tags: 'Website', image: '/Portfolio/live/remi-roofing.webp' , leads: 21, conv: 15 },
+  { name: "Jimbo's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/jimbos.webp', href: '/case-studies/jimbos-exterior-cleaning/' , leads: 144 },
+  { name: 'Ayrshire Fencing Group', tags: 'Website · Local SEO', image: '/Portfolio/live/ayrshire-fencing.webp' , leads: 100 },
+  { name: 'RB Joinery', tags: 'Website · Local SEO', image: '/Portfolio/live/rb-joinery.webp', href: '/case-studies/rb-joinery/' , leads: 50 },
+  { name: 'Double O Detailing', tags: 'Website · SEO audit', image: '/Portfolio/live/double-o.webp' , leads: 52 },
+  { name: 'EK Power Washing', tags: 'Website · Local SEO', image: '/Portfolio/live/ek-power-washing.webp', href: '/case-studies/ek-power-washing/' , leads: 36 },
+  { name: "Christie's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/christies.webp', href: '/case-studies/christies-exterior-cleaning/' , leads: 21 },
+  { name: 'Cutting Edge Landscaping', tags: 'Website', image: '/Portfolio/live/cutting-edge.webp' , leads: 36 },
+  { name: 'Remi Roofing Solutions', tags: 'Website', image: '/Portfolio/live/remi-roofing.webp' , leads: 21 },
 ];
 
 export const caseStudies = [
@@ -37,7 +37,7 @@ export const caseStudies = [
     slug: 'ek-power-washing', name: 'EK Power Washing', place: 'East Kilbride, South Lanarkshire',
     title: '32 Enquiries In 7 Weeks From A New Website.',
     text: 'A new website and local SEO for an East Kilbride exterior cleaner, with every form, call and text tracked.',
-    image: '/case-studies/ek-power-washing-mappack.webp', leadsFor: 'EK Power Washing', stats: [['32', 'Enquiries in 7 weeks'], ['1 in 3', 'Website visitors get in touch']],
+    image: '/case-studies/ek-power-washing-mappack.webp', leadsFor: 'EK Power Washing', stats: [['32', 'Enquiries in 7 weeks'], ['#1', 'On Google Maps for artificial grass cleaning']],
   },
   {
     slug: 'rb-joinery', name: 'RB Joinery', place: 'Kilmarnock, Ayrshire',
@@ -48,8 +48,8 @@ export const caseStudies = [
   {
     slug: 'christies-exterior-cleaning', name: "Christie's Exterior Cleaning", place: 'Mayfield, Midlothian',
     title: '23 Enquiries In 10 Weeks From A Brand New Site.',
-    text: 'Website and local SEO for a Midlothian gutter and roof cleaner. Roughly 1 in 6 visitors from Google gets in touch.',
-    image: '/Portfolio/live/christies.webp', stats: [['23', 'Enquiries in 10 weeks'], ['1 in 6', 'Website visitors get in touch']],
+    text: 'Website and local SEO for a Midlothian gutter and roof cleaner, now showing up on Google Maps for gutter cleaning around Mayfield.',
+    image: '/Portfolio/live/christies.webp', stats: [['23', 'Enquiries in 10 weeks'], ['+59%', 'More often seen on Google']],
   },
   {
     slug: 'anderson-roofing', name: 'Anderson Roofing & Building', place: 'Falkirk',
@@ -176,11 +176,11 @@ export const caseDetails = {
     lead: 'How an East Kilbride exterior cleaner turned a new website into 32 tracked enquiries in seven weeks, with more than a third of Google visitors getting in touch.',
     image: '/Portfolio/live/ek-power-washing.webp', leadsFor: 'EK Power Washing',
     meta: [['Client', 'EK Power Washing'], ['Location', 'East Kilbride'], ['Trade', 'Exterior cleaning'], ['Services', 'Website · Local SEO']],
-    stats: [['32', 'Enquiries in 7 weeks'], ['1 in 3', 'Website visitors get in touch'], ['#1', 'On Google Maps for artificial grass cleaning']],
+    stats: [['32', 'Enquiries in 7 weeks'], ['#1', 'On Google Maps for artificial grass cleaning']],
     sections: [
       ['The Challenge', ['EK Power Washing cleans driveways, patios, gutters and artificial grass across East Kilbride and South Lanarkshire, and installs Christmas lights in the winter. The business needed a website that would rank for local searches and actually turn visitors into booked jobs.', 'It also needed proof: every form, call and text tracked, so the owner could see exactly what the site was bringing in.']],
       ['The Strategy', ['Service pages for each job people search for: driveway, patio, gutter, render, artificial grass and Christmas light installation, each built around East Kilbride searches.', 'Google Business Profile work so the business shows on Maps for the services it already does well.', 'Full lead tracking through Leadzap: website forms, a tracked phone number and missed-call text-back, so no enquiry is lost.']],
-      ['The Results', ['Between 6 October and 24 November 2026 the site brought in 32 enquiries: 21 through the website and 10 by phone or text. One missed call got an automatic text back so the job wasn\'t lost. More than 1 in 3 people who found the site on Google got in touch.', 'Visits from Google almost tripled in a month, from 19 to 54 a fortnight. Christmas light installation alone brought in 23 enquiries, and EK comes up first on Google for "christmas light installation east kilbride".', 'Search for artificial grass cleaning anywhere in East Kilbride and EK Power Washing comes up first or second on Google Maps.']],
+      ['The Results', ['Between 6 October and 24 November 2026 the site brought in 32 enquiries: 21 through the website and 10 by phone or text. One missed call got an automatic text back so the job wasn\'t lost.', 'Visits from Google almost tripled in a month, from 19 to 54 a fortnight. Christmas light installation alone brought in 23 enquiries, and EK comes up first on Google for "christmas light installation east kilbride".', 'Search for artificial grass cleaning anywhere in East Kilbride and EK Power Washing comes up first or second on Google Maps.']],
     ],
     figures: [['/case-studies/ek-power-washing-mappack.webp', 'Where EK shows on Google Maps for "artificial grass cleaning"', 'Each dot is a spot around East Kilbride. The number is where EK appears when someone searches from there: 1st across the north of the town, 2nd in the south.']],
   },
@@ -189,11 +189,11 @@ export const caseDetails = {
     lead: 'How a Midlothian gutter and roof cleaning business got 23 enquiries in its first ten weeks from a brand new website.',
     image: '/Portfolio/live/christies.webp',
     meta: [['Client', "Christie's Exterior Cleaning Ltd"], ['Location', 'Mayfield, Midlothian'], ['Trade', 'Gutter & roof cleaning'], ['Services', 'Website · Local SEO']],
-    stats: [['23', 'Enquiries in 10 weeks'], ['1 in 6', 'Website visitors get in touch'], ['+59%', 'More often seen on Google']],
+    stats: [['23', 'Enquiries in 10 weeks'], ['+59%', 'More often seen on Google']],
     sections: [
       ['The Challenge', ["Christie's cleans gutters, roofs, driveways and patios from Mayfield across Midlothian, Edinburgh and the Lothians. It's a competitive market, with Edinburgh searches dominated by bigger, established firms.", 'The goal was a site that would start bringing in enquiries straight away and build towards the bigger Edinburgh searches over time.']],
       ['The Strategy', ['A fast website with a page for each service, written around the gutter and roof cleaning searches people make across Midlothian and Edinburgh.', 'Google Business Profile optimisation around Mayfield, with gutter cleaning as the lead service.', 'Lead tracking through Leadzap: website forms, a tracked phone number and missed-call text-back.']],
-      ['The Results', ['From 14 September to 19 November 2026 the business received 23 enquiries: 16 through the website and 7 by phone or text. Three missed calls got an automatic text back so those jobs weren\'t lost. Around 1 in 6 people who found the site on Google got in touch.', 'The site is now seen on Google 59% more often than in its first fortnight, and gutter cleaning searches showing the site more than doubled. It\'s climbing for the bigger searches too: "gutter cleaning penicuik" moved from 22nd to 13th.', 'On Google Maps, Christie\'s now shows up for gutter cleaning almost everywhere around Mayfield.']],
+      ['The Results', ['From 14 September to 19 November 2026 the business received 23 enquiries: 16 through the website and 7 by phone or text. Three missed calls got an automatic text back so those jobs weren\'t lost.', 'The site is now seen on Google 59% more often than in its first fortnight, and gutter cleaning searches showing the site more than doubled. It\'s climbing for the bigger searches too: "gutter cleaning penicuik" moved from 22nd to 13th.', 'On Google Maps, Christie\'s now shows up for gutter cleaning almost everywhere around Mayfield.']],
     ],
     figures: [],
   },
@@ -206,7 +206,7 @@ export const caseDetails = {
     sections: [
       ['The Challenge', ['Anderson Roofing & Building covers new roofs, roof repairs, flat roofing, gutters and roughcasting around Falkirk and Stirlingshire. Roofing is one of the most competitive local trades on Google, with established firms holding the map pack.', 'The business needed to show up on Maps across Falkirk, not just next to the yard, and to track every call and form so it could see what was working.']],
       ['The Strategy', ['Service pages for each roofing job, written around the Falkirk searches homeowners actually make.', 'Google Business Profile optimisation so the business ranks across the whole town on Maps.', 'Lead tracking through Leadzap: website forms, a tracked phone number and missed-call text-back.']],
-      ['The Results', ['Search for a new roof almost anywhere in Falkirk and Anderson comes up in the top 3 on Google Maps, and first across the west and centre of town. For "roofer" and "roof repairs" it shows up across the whole town too.', 'From 25 September to 24 November 2026 the business received 9 enquiries from 60 people who found the site on Google, including roof repairs, gutter repairs and a new roof.', 'The site is now seen on Google 55% more often, and it\'s climbing fast for the big searches: "roof repairs falkirk" moved from 39th to 26th, and "roughcasters falkirk" from 60th to 20th.']],
+      ['The Results', ['Search for a new roof almost anywhere in Falkirk and Anderson comes up in the top 3 on Google Maps, and first across the west and centre of town. For "roofer" and "roof repairs" it shows up across the whole town too.', 'From 25 September to 24 November 2026 the business received 9 enquiries from Google, including roof repairs, gutter repairs and a new roof.', 'The site is now seen on Google 55% more often, and it\'s climbing fast for the big searches: "roof repairs falkirk" moved from 39th to 26th, and "roughcasters falkirk" from 60th to 20th.']],
     ],
     figures: [['/case-studies/anderson-roofing-mappack.webp', 'Where Anderson shows on Google Maps for "new roof"', 'Each dot is a spot around Falkirk. The number is where Anderson appears when someone searches from there. Almost every dot is a 1, 2 or 3.']],
   },
