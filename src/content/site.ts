@@ -31,7 +31,7 @@ export const caseStudies = [
     slug: 'jimbos-exterior-cleaning', name: "Jimbo's Exterior Cleaning", place: 'Irvine, Ayrshire',
     title: '#1 On Google, Getting 2–3 Jobs A Week.',
     text: 'A website and local SEO that put Jimbo\'s at the top of Google Maps when people in Irvine search for a cleaner.',
-    image: '/case-studies/jimbos-rank-map.png', video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning", stats: [['#1', 'On Google Maps across Irvine'], ['1 in 6', 'Website visitors get in touch']],
+    image: '/case-studies/jimbos-rank-map.png', video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning", leadsOnCard: true, stats: [['#1', 'On Google Maps for gutter cleaning']],
   },
   {
     slug: 'ek-power-washing', name: 'EK Power Washing', place: 'East Kilbride, South Lanarkshire',
@@ -163,11 +163,11 @@ export const caseDetails = {
     lead: 'How a local exterior cleaning business went from barely visible on Google to ranking #1 for the searches that bring in paying customers.',
     video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning",
     meta: [['Client', "Jimbo's Exterior Cleaning"], ['Location', 'Irvine, Ayrshire'], ['Trade', 'Exterior cleaning'], ['Services', 'Website · Local SEO']],
-    stats: [['#1', 'On Google Maps across Irvine'], ['1 in 6', 'Website visitors get in touch'], ['29x', 'More visitors from Google']],
+    stats: [['#1', 'On Google Maps for gutter cleaning'], ['29x', 'More visitors from Google']],
     sections: [
       ['The Challenge', ["Jimbo's Exterior Cleaning offers roof cleaning, gutter cleaning and exterior washing across Irvine and the wider Ayrshire area. Like a lot of local tradespeople, the business relied almost entirely on word of mouth and repeat customers. The website wasn't bringing in new enquiries because it wasn't being found for the searches that mattered.", "The goal was straightforward: get Jimbo's showing up on Google for the exact terms local homeowners were typing in, and turn that visibility into real, trackable clicks and calls."]],
       ['The Strategy', ['Local keyword targeting: on-page SEO built around the exact service and location searches Jimbo\'s customers use, instead of generic industry terms nobody was searching for.', 'Local map coverage: Google Business Profile optimisation and location signals to build consistent visibility across Irvine and the surrounding towns, not just a single postcode.', 'Technical and content foundations: a fast, mobile-friendly site with clear service pages, so traffic from search actually converted into enquiries.']],
-      ['The Results', ['Visits from Google grew 29x, and Jimbo\'s now ranks #1 on Google for "roof cleaner Irvine" and "gutter cleaner Irvine", the two highest-intent searches in the local market.', 'Search for gutter, roof or driveway cleaning anywhere in Irvine and Jimbo\'s comes up first on Google Maps. For window cleaning it\'s first across most of the town and second or third on the western edge.', 'In the last month, 78 people found the website on Google and 13 of them sent an enquiry. That\'s about 1 in 6 visitors turning into a potential job, and "roof cleaning ayrshire" moved up from 6th to 3rd on Google.']],
+      ['The Results', ['Visits from Google grew 29x, and Jimbo\'s now ranks #1 on Google for "roof cleaner Irvine" and "gutter cleaner Irvine", the two highest-intent searches in the local market.', 'Search for gutter, roof or driveway cleaning anywhere in Irvine and Jimbo\'s comes up first on Google Maps. For window cleaning it\'s first across most of the town and second or third on the western edge.', 'In the last month the website brought in 13 enquiries from Google, and "roof cleaning ayrshire" moved up from 6th to 3rd.']],
     ],
     figures: [['/case-studies/jimbos-mappack.webp', 'Where Jimbo\'s shows on Google Maps for "gutter cleaning"', 'Each dot is a spot around Irvine. The number is where Jimbo\'s appears when someone searches from there. Every dot is a 1: top of the list.'], ['/case-studies/jimbos-gsc-graph.png', 'Visits from Google, week by week', 'Weekly clicks and impressions climbing steadily as rankings improved.']],
   },

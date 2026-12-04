@@ -3,6 +3,12 @@ import Layout from '../layouts/Layout.astro';
 import Section from '../components/site/Section.astro';
 import PageHero from '../components/site/PageHero.astro';
 import { caseStudies, work } from '../content/site';
+import { getLeadStats } from '../lib/leadStats';
+const st = await getLeadStats();
+const cardStats = (c: (typeof caseStudies)[number]) => {
+  const n = 'leadsOnCard' in c && c.leadsOnCard && c.leadsFor ? st.clients.find((x) => x.name === c.leadsFor)?.leads : undefined;
+  return [...(n ? [[n.toLocaleString('en-GB'), 'Leads generated']] : []), ...c.stats];
+};
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const img = (slug: string, fallback: string) => work.find((w) => w.href === `/case-studies/${slug}/`)?.image ?? fallback;
 ---
@@ -17,7 +23,7 @@ const img = (slug: string, fallback: string) => work.find((w) => w.href === `/ca
             <small>Case Study - {c.name} · {c.place}</small>
             <h2>{c.title}</h2>
             <p>{c.text}</p>
-            <div class="cx-results">{c.stats.map(([v, l]) => <div><b>{v}</b><span>{l}</span></div>)}</div>
+            <div class="cx-results">{cardStats(c).map(([v, l]) => <div><b>{v}</b><span>{l}</span></div>)}</div>
             <a class="cx-btn" href={`/case-studies/${c.slug}/`}>Read the case study <span class="cx-ab" set:html={arrow} /></a>
           </div>
         </article>
