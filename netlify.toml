@@ -22,6 +22,16 @@
   status = 301
 
 [[redirects]]
+  from = "/case-studies/double-o-detailing"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/double-o-detailing/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
   from = "/gallery"
   to = "/case-studies"
   status = 301

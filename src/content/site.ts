@@ -19,7 +19,7 @@ export const work = [
   { name: "Jimbo's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/jimbos.webp', href: '/case-studies/jimbos-exterior-cleaning/' , leads: 144, conv: 18 },
   { name: 'Ayrshire Fencing Group', tags: 'Website · Local SEO', image: '/Portfolio/live/ayrshire-fencing.webp' , leads: 100, conv: 31 },
   { name: 'RB Joinery', tags: 'Website · Local SEO', image: '/Portfolio/live/rb-joinery.webp', href: '/case-studies/rb-joinery/' , leads: 50, conv: 9 },
-  { name: 'Double O Detailing', tags: 'Website · SEO audit', image: '/Portfolio/live/double-o.webp', href: '/case-studies/double-o-detailing/' , leads: 52, conv: 4 },
+  { name: 'Double O Detailing', tags: 'Website · SEO audit', image: '/Portfolio/live/double-o.webp' , leads: 52, conv: 4 },
   { name: 'EK Power Washing', tags: 'Website · Local SEO', image: '/Portfolio/live/ek-power-washing.webp', href: '/case-studies/ek-power-washing/' , leads: 36, conv: 37 },
   { name: "Christie's Exterior Cleaning", tags: 'Website · Local SEO', image: '/Portfolio/live/christies.webp', href: '/case-studies/christies-exterior-cleaning/' , leads: 21, conv: 15 },
   { name: 'Cutting Edge Landscaping', tags: 'Website', image: '/Portfolio/live/cutting-edge.webp' , leads: 36, conv: 29 },
@@ -62,12 +62,6 @@ export const caseStudies = [
     title: 'Search Visibility That Turned Into Real Bookings.',
     text: 'Local SEO for a removals business that got 700% more visits from Google and filled the diary.',
     image: '/case-studies/chris-gsc-graph.png', stats: [['+700%', 'More visits from Google'], ['36k', 'Times seen on Google']],
-  },
-  {
-    slug: 'double-o-detailing', name: 'Double O Detailing', place: 'Killearn, Stirlingshire',
-    title: 'Recovering A Site Hit By Google’s Spam Update.',
-    text: 'Found and removed the doorway and duplicate pages dragging the site down, then rebuilt it lean.',
-    image: '', stats: [['~280', 'URLs cleaned up'], ['-93%', 'Page weight']],
   },
 ];
 
