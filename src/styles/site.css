@@ -400,7 +400,7 @@ html{scroll-padding-top:84px}
 
 /* contact methods */
 .cx-cmeth{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
-@media(max-width:900px){.cx-cmeth{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.cx-cmeth{grid-template-columns:minmax(0,1fr)}.cx-cmeth .cx-lightform{order:-1}}
 .cx-mlist{display:grid;gap:16px}
 .cx-mcard{display:flex;gap:16px;align-items:center;background:#fff;border:1.5px solid var(--cx-ink);border-radius:18px;padding:22px;text-decoration:none;color:var(--cx-ink)}
 .cx-mcard:hover{border-color:var(--cx-accent)}
