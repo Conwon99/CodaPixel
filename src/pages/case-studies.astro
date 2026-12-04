@@ -12,7 +12,7 @@ const img = (slug: string, fallback: string) => work.find((w) => w.href === `/ca
     <div class="cx-wrap" style="display:grid;gap:56px">
       {caseStudies.map((c) => (
         <article class="cx-cs-row">
-          <a class="cx-cs-img" href={`/case-studies/${c.slug}/`}>{(img(c.slug, c.image)) ? <img src={img(c.slug, c.image)} alt={`${c.name} website`} loading="lazy" width="1150" height="647" /> : <span>SEO audit</span>}</a>
+          {c.video ? <div class="cx-cs-img cx-cs-img--video"><video src={c.video} poster={c.poster} controls playsinline preload="none" aria-label={`${c.name} client testimonial`}></video></div> : <a class="cx-cs-img" href={`/case-studies/${c.slug}/`}>{(img(c.slug, c.image)) ? <img src={img(c.slug, c.image)} alt={`${c.name} website`} loading="lazy" width="1150" height="647" /> : <span>SEO audit</span>}</a>}
           <div class="cx-cs-copy">
             <small>Case Study - {c.name} · {c.place}</small>
             <h2>{c.title}</h2>

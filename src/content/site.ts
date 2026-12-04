@@ -31,7 +31,7 @@ export const caseStudies = [
     slug: 'jimbos-exterior-cleaning', name: "Jimbo's Exterior Cleaning", place: 'Irvine, Ayrshire',
     title: '#1 On Google, Getting 2–3 Jobs A Week.',
     text: 'A website and local SEO that put Jimbo\'s at the top of Google Maps when people in Irvine search for a cleaner.',
-    image: '/case-studies/jimbos-rank-map.png', video: '/video/jimbos-hero.mp4', poster: '/video/jimbos-hero-poster.jpg', leadsFor: "Jimbo's Cleaning", stats: [['#1', 'On Google Maps across Irvine'], ['1 in 6', 'Website visitors get in touch']],
+    image: '/case-studies/jimbos-rank-map.png', video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning", stats: [['#1', 'On Google Maps across Irvine'], ['1 in 6', 'Website visitors get in touch']],
   },
   {
     slug: 'ek-power-washing', name: 'EK Power Washing', place: 'East Kilbride, South Lanarkshire',
@@ -161,7 +161,7 @@ export const caseDetails = {
   'jimbos-exterior-cleaning': {
     name: "Jimbo's Exterior Cleaning", h1: '#1 On Google, Getting 2–3 Jobs A Week.', url: 'https://jimboscleaning.com', urlLabel: 'jimboscleaning.com',
     lead: 'How a local exterior cleaning business went from barely visible on Google to ranking #1 for the searches that bring in paying customers.',
-    video: '/video/jimbos-hero.mp4', poster: '/video/jimbos-hero-poster.jpg', leadsFor: "Jimbo's Cleaning",
+    video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning",
     meta: [['Client', "Jimbo's Exterior Cleaning"], ['Location', 'Irvine, Ayrshire'], ['Trade', 'Exterior cleaning'], ['Services', 'Website · Local SEO']],
     stats: [['#1', 'On Google Maps across Irvine'], ['1 in 6', 'Website visitors get in touch'], ['29x', 'More visitors from Google']],
     sections: [
