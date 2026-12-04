@@ -1,25 +1,17 @@
 ---
 import { portfolio } from '../../content/site';
-const sites = [...portfolio].sort((a, b) => b.leads - a.leads);
-const totalLeads = sites.reduce((n, s) => n + s.leads, 0);
-const totalVisits = sites.reduce((n, s) => n + s.visits, 0);
+const sites = portfolio.filter((s) => s.image).sort((a, b) => b.leads - a.leads);
 const fmt = (n: number) => n.toLocaleString('en-GB');
-const host = (u: string) => u.replace(/^https?:\/\//, '').replace(/\/$/, '');
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 ---
 <section class="cx-sec" id="our-websites">
   <div class="cx-wrap">
     <div class="cx-head"><div><div class="cx-eb">Our work</div><h2 class="cx-h2">Websites We've Built</h2></div><div class="cx-aside"><p>Every site we've built for trade businesses across Scotland, with the leads and Google visits each one has brought in.</p></div></div>
-      <div class="cx-pfsum">
-      <div><b>{sites.length}</b><span>Live websites</span></div>
-      <div><b>{fmt(totalLeads)}</b><span>Leads generated</span></div>
-      <div><b>{fmt(totalVisits)}</b><span>Visits from Google</span></div>
-    </div>
     <div class="cx-pfgrid">
       {sites.map((s) => (
         <article class="cx-pfcard">
           <a class="cx-pfimg" href={s.url} target="_blank" rel="noopener" aria-label={`Visit ${s.name} website`}>
-            {s.image ? <img src={s.image} alt={`${s.name} website`} loading="lazy" width="800" height="450" /> : <span class="cx-pfph"><b>{s.name}</b><small>{host(s.url)}</small></span>}
+            <img src={s.image} alt={`${s.name} website`} loading="lazy" width="800" height="450" />
           </a>
           <div class="cx-pfbody">
             <h3>{s.name}</h3>
