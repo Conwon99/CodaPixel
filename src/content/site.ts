@@ -105,7 +105,7 @@ export const GOOGLE_REVIEWS_URL = 'https://www.google.com/maps?cid=1526182892052
 
 export const plans: { name: string; sub?: string; blurb: string; price: number; first?: number; hot?: boolean; features: string[] }[] = [
   { name: 'Organic Leads Package', sub: 'Google + AI Visibility', blurb: 'A website built to win enquiries, then found on Google and in AI search.', price: 250, features: ['Website design and hosting', 'Local SEO', 'GEO: show up in AI search (ChatGPT, Google AI)', 'Google Business Profile optimisation', 'Review generation strategy', 'Lead and call tracking', 'Monthly SEO work and reporting'] },
-  { name: 'Meta Ads + SEO', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in Organic Leads', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
+  { name: 'Accelerated Leads Package', sub: 'Google, AI + Meta Ads', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in Organic Leads', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
 ];
 
 export const faqs = [
