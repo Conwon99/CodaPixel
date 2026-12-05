@@ -103,10 +103,9 @@ export const allReviews = [
 
 export const GOOGLE_REVIEWS_URL = 'https://www.google.com/maps?cid=15261828920523268496';
 
-export const plans = [
-  { name: 'Starter', blurb: 'A professional website without a large upfront cost.', price: 89, features: ['Mobile-friendly website', 'Hosting, SSL and maintenance', 'Contact forms', 'Basic on-page SEO', '1 hour of updates a month'] },
-  { name: 'Growth', blurb: 'Get found on Google and bring in a steady flow of enquiries.', price: 249, hot: true, features: ['Everything in Starter', 'Local SEO', 'Google Business Profile optimisation', 'Review generation strategy', 'Monthly SEO work and reporting', 'Unlimited website updates'] },
-  { name: 'Full Service', blurb: 'We run your whole lead generation. Ad spend is separate.', price: 879, features: ['Everything in Growth', 'Google Ads management', 'Landing pages', 'Call and enquiry tracking', 'Ongoing ad testing', 'Priority support'] },
+export const plans: { name: string; blurb: string; price: number; first?: number; hot?: boolean; features: string[] }[] = [
+  { name: 'SEO', blurb: 'Get found on Google and bring in a steady flow of enquiries.', price: 250, features: ['Local SEO', 'Google Business Profile optimisation', 'Review generation strategy', 'Monthly SEO work and reporting', 'Lead and call tracking'] },
+  { name: 'Meta Ads + SEO', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in SEO', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
 ];
 
 export const faqs = [
