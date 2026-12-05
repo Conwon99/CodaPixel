@@ -163,6 +163,7 @@ html{scroll-padding-top:84px}
 .cx-plan{position:relative;background:var(--cx-white);border:1px solid var(--cx-light);border-radius:20px;padding:32px;display:grid;gap:18px;align-content:start}
 .cx-plan.hot{background:var(--cx-dark);color:#fff;border-color:var(--cx-dark)}
 .cx-plan h3{font-size:22px;letter-spacing:-.03em;font-weight:600}
+.cx-plan h3 .cx-sub{display:block;font-size:15px;letter-spacing:0;font-weight:500;color:var(--cx-mute);margin-top:4px}
 .cx-plan p{color:var(--cx-mute);font-size:15px}
 .cx-price{display:flex;align-items:baseline;gap:8px}
 .cx-price b{font:600 72px/.9 var(--cx-teko)}

@@ -161,7 +161,7 @@ const svcIcons: Record<string, string> = {
         {plans.map((p) => (
           <article class={`cx-plan${p.hot ? ' hot' : ''}`}>
             {p.hot && <span class="cx-badge">Most popular</span>}
-            <h3>{p.name}</h3><p>{p.blurb}</p>
+            <h3>{p.name}{p.sub && <small class="cx-sub">({p.sub})</small>}</h3><p>{p.blurb}</p>
             {p.first ? <div class="cx-price"><b>£{p.first}</b><span>first month</span></div> : <div class="cx-price"><b>£{p.price}</b><span>per month</span></div>}
             {p.first && <p class="cx-then">Then £{p.price} per month</p>}
             <a class="cx-btn" href="/contact/">Get started <span class="cx-ab" set:html={arrow} /></a>

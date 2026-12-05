@@ -103,9 +103,9 @@ export const allReviews = [
 
 export const GOOGLE_REVIEWS_URL = 'https://www.google.com/maps?cid=15261828920523268496';
 
-export const plans: { name: string; blurb: string; price: number; first?: number; hot?: boolean; features: string[] }[] = [
-  { name: 'SEO', blurb: 'Get found on Google and bring in a steady flow of enquiries.', price: 250, features: ['Local SEO', 'Google Business Profile optimisation', 'Review generation strategy', 'Monthly SEO work and reporting', 'Lead and call tracking'] },
-  { name: 'Meta Ads + SEO', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in SEO', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
+export const plans: { name: string; sub?: string; blurb: string; price: number; first?: number; hot?: boolean; features: string[] }[] = [
+  { name: 'Organic Leads Package', sub: 'Google + AI Visibility', blurb: 'A website built to win enquiries, then found on Google and in AI search.', price: 250, features: ['Website design and hosting', 'Local SEO', 'GEO: show up in AI search (ChatGPT, Google AI)', 'Google Business Profile optimisation', 'Review generation strategy', 'Lead and call tracking', 'Monthly SEO work and reporting'] },
+  { name: 'Meta Ads + SEO', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in Organic Leads', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
 ];
 
 export const faqs = [
