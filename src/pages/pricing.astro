@@ -2,11 +2,27 @@
 import Layout from '../layouts/Layout.astro';
 import Section from '../components/site/Section.astro';
 import PageHero from '../components/site/PageHero.astro';
-import { plans } from '../content/site';
+import { plans, caseStudies } from '../content/site';
+const picks = ['jimbos-exterior-cleaning', 'ek-power-washing', 'christies-exterior-cleaning'].map((slug) => caseStudies.find((c) => c.slug === slug)!);
 ---
 <Layout title="Pricing | CodaPixel Local SEO & Meta Ads" description="Simple monthly pricing for local SEO and Meta ads for trade businesses in Scotland. SEO and Meta ads from £250/month." canonical="/pricing/" ogImage="/C logo.webp">
   <PageHero title="Simple Pricing" hl="Pricing" lead="Monthly plans for trade businesses. No long contracts." crumbs={[{ label: 'Pricing' }]} />
   <Section name="pricing" head={false} />
+  <section class="cx-sec cx-pcs" aria-labelledby="pcs-h">
+    <div class="cx-wrap">
+      <div class="cx-ph"><div class="cx-eb">Case studies</div><h2 class="cx-h2" id="pcs-h">See What These Plans Deliver</h2></div>
+      <div class="cx-g3">
+        {picks.map((c) => (
+          <a class="cx-pc" href={`/case-studies/${c.slug}/`}>
+            <div class="cx-pc-img"><img src={c.image} alt={`${c.name} results`} loading="lazy" width="520" height="340" /></div>
+            <small>{c.name} · {c.place}</small>
+            <h3>{c.title}</h3>
+            <span class="cx-pc-link">Read case study →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
   <Section name="reviews" />
   <Section name="cta" />
 </Layout>

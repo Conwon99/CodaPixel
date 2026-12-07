@@ -83,8 +83,8 @@ export const caseStudies = [
 
 // Real Google reviews (Google Maps, CodaPixel, 5.0 from 12 reviews). Excerpts are verbatim.
 export const reviews = [
-  { name: 'William McCarroll', role: 'Ayrshire Fencing Group', text: 'He listened to my ideas and preferences, gave me advice and pretty much nailed it first time… Had a few leads already after just a couple of weeks.' },
   { name: 'Dirty Deeds', role: 'Google review', text: 'Since partnering with them, I’ve been receiving upwards of 10 + extra leads per week directly through my website.' },
+  { name: 'William McCarroll', role: 'Ayrshire Fencing Group', text: 'He listened to my ideas and preferences, gave me advice and pretty much nailed it first time… Had a few leads already after just a couple of weeks.' },
   { name: 'Double-O Detailing', role: 'Google review', text: 'Thorough and professional throughout the entire process, and has a multitude of knowledge when it comes to web design and SEO.' },
   { name: 'Jim Catterson', role: 'Google review', text: 'Absolutely brilliant experience from start to finish. The website was designed exactly how I wanted—clean, professional, and easy to use.' },
   { name: 'Gordie Graham', role: 'Google review', text: 'Delivers top class results, keeps you informed at all times, and is a master of SEO and web design.' },
