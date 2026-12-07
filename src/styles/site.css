@@ -507,3 +507,9 @@ html{scroll-padding-top:84px}
 .cx-pc small{color:var(--cx-mute);font-size:13px}
 .cx-pc h3{font-size:19px;letter-spacing:-.02em;font-weight:600;line-height:1.25}
 .cx-pc-link{font-weight:600;font-size:15px}
+
+.cx-pffilter{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.cx-pffilter button{font:inherit;font-size:15px;font-weight:500;padding:10px 18px;border-radius:999px;border:1px solid var(--cx-light);background:#fff;color:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.cx-pffilter button:hover{border-color:var(--cx-dark)}
+.cx-pffilter button.on{background:var(--cx-dark);border-color:var(--cx-dark);color:#fff}
+.cx-pfcard[hidden]{display:none}
