@@ -103,8 +103,9 @@ export const allReviews = [
 
 export const GOOGLE_REVIEWS_URL = 'https://www.google.com/maps?cid=15261828920523268496';
 
-export const plans: { name: string; sub?: string; blurb: string; price: number; first?: number; hot?: boolean; features: string[] }[] = [
+export const plans: { name: string; sub?: string; blurb: string; price: number; first?: number; note?: string; hot?: boolean; features: string[] }[] = [
   { name: 'Organic Leads Package', sub: 'Google + AI Visibility', blurb: 'A website built to win enquiries, then found on Google and in AI search.', price: 250, features: ['Website design and hosting', 'Local SEO', 'GEO: show up in AI search (ChatGPT, Google AI)', 'Google Business Profile optimisation', 'Review generation strategy', 'Lead and call tracking', 'Monthly SEO work and reporting'] },
+  { name: 'Meta Ads Package', sub: 'Facebook + Instagram Ads', blurb: 'Facebook and Instagram ads that put your work in front of local homeowners and bring in enquiries fast.', price: 250, note: 'Does not include ad spend. We recommend £15–30/day, paid directly to Meta.', features: ['Campaign setup and audience targeting', 'Ad creative and copy from your real work', 'Lead forms and landing pages', 'Ongoing ad testing and optimisation', 'Leads and cost per lead tracked in Leadzap', 'Monthly leads report'] },
   { name: 'Accelerated Leads Package', sub: 'Google, AI + Meta Ads', blurb: 'Local SEO plus Facebook and Instagram ads for faster leads. Ad spend is separate.', price: 800, first: 450, hot: true, features: ['Everything in Organic Leads', 'Facebook and Instagram ads management', 'Ad creative and copy', 'Lead forms and audience targeting', 'Ongoing ad testing', 'Monthly leads report'] },
 ];
 

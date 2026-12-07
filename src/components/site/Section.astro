@@ -157,13 +157,14 @@ const svcIcons: Record<string, string> = {
   <section class="cx-sec" id="pricing">
     <div class="cx-wrap">
       {head && <div class="cx-ph"><div class="cx-eb">Pricing</div><h2 class="cx-h2">Simple Plans</h2><p>Monthly plans with no long contracts. Move up when you're ready.</p></div>}
-      <div class="cx-g2">
+      <div class="cx-g3">
         {plans.map((p) => (
           <article class={`cx-plan${p.hot ? ' hot' : ''}`}>
             {p.hot && <span class="cx-badge">Most popular</span>}
             <h3>{p.name}{p.sub && <small class="cx-sub">({p.sub})</small>}</h3><p>{p.blurb}</p>
             {p.first ? <div class="cx-price"><b>£{p.first}</b><span>first month</span></div> : <div class="cx-price"><b>£{p.price}</b><span>per month</span></div>}
             {p.first && <p class="cx-then">Then £{p.price} per month</p>}
+            {p.note && <p class="cx-note">{p.note}</p>}
             <a class="cx-btn" href="/contact/">Get started <span class="cx-ab" set:html={arrow} /></a>
             <strong style="font-size:15px">What's included:</strong>
             <ul>{p.features.map((f) => <li>{f}</li>)}</ul>

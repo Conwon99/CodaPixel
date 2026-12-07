@@ -170,6 +170,7 @@ html{scroll-padding-top:84px}
 .cx-price span{color:var(--cx-mute);font-size:15px}
 .cx-plan .cx-then{margin-top:-10px;font-weight:600}
 .cx-plan.hot .cx-then{color:#fff}
+.cx-plan .cx-note{margin-top:-10px;font-size:14px;font-style:italic}
 .cx-plan .cx-btn{justify-content:space-between}
 .cx-plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
 .cx-plan li{display:flex;gap:10px;align-items:center}
