@@ -7,6 +7,7 @@ import { plans } from '../content/site';
 <Layout title="Pricing | CodaPixel Local SEO & Meta Ads" description="Simple monthly pricing for local SEO and Meta ads for trade businesses in Scotland. SEO and Meta ads from £250/month." canonical="/pricing/" ogImage="/C logo.webp">
   <PageHero title="Simple Pricing" hl="Pricing" lead="Monthly plans for trade businesses. No long contracts." crumbs={[{ label: 'Pricing' }]} />
   <Section name="pricing" head={false} />
+  <Section name="reviews" />
   <Section name="cta" />
 </Layout>
 <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'OfferCatalog', name: 'CodaPixel pricing', itemListElement: plans.map((p) => ({ '@type': 'Offer', name: p.name, description: p.blurb, priceCurrency: 'GBP', price: p.price, priceSpecification: { '@type': 'UnitPriceSpecification', price: p.price, priceCurrency: 'GBP', unitText: 'MONTH' } })) })} />
