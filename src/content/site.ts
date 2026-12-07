@@ -17,18 +17,20 @@ export const steps = [
 // Every live client site, with Leadzap figures (snapshot 4 Dec 2026).
 // leads: all-time leads (forms + calls, spam/duplicates excluded).
 // visits: visits from Google search since tracking began.
+export const tradeCats = ['Exterior cleaning', 'Joinery', 'Roofing', 'Landscaping'];
+
 export const portfolio = [
-  { name: "Jimbo's Exterior Cleaning", trade: 'Exterior cleaning', place: 'Irvine', url: 'https://jimboscleaning.com', image: '/Portfolio/live/jimbos.webp', leads: 147, visits: 798, caseStudy: '/case-studies/jimbos-exterior-cleaning/' },
-  { name: 'Ayrshire Fencing Group', trade: 'Fencing', place: 'Ayrshire', url: 'https://ayrshirefencinggroup.com', image: '/Portfolio/live/ayrshire-fencing.webp', leads: 91, visits: 517 },
+  { name: "Jimbo's Exterior Cleaning", cat: 'Exterior cleaning', trade: 'Exterior cleaning', place: 'Irvine', url: 'https://jimboscleaning.com', image: '/Portfolio/live/jimbos.webp', leads: 147, visits: 798, caseStudy: '/case-studies/jimbos-exterior-cleaning/' },
+  { name: 'Ayrshire Fencing Group', cat: 'Landscaping', trade: 'Fencing', place: 'Ayrshire', url: 'https://ayrshirefencinggroup.com', image: '/Portfolio/live/ayrshire-fencing.webp', leads: 91, visits: 517 },
   { name: 'Double O Detailing', trade: 'Car detailing', place: 'Killearn', url: 'https://doubleodetailing.co.uk', image: '/Portfolio/live/double-o.webp', leads: 52, visits: 871 },
-  { name: 'EK Power Washing', trade: 'Exterior cleaning', place: 'East Kilbride', url: 'https://ekpowerwashing.co.uk', image: '/Portfolio/live/ek-power-washing.webp', leads: 51, visits: 157, caseStudy: '/case-studies/ek-power-washing/' },
-  { name: 'RB Joinery', trade: 'Joinery', place: 'Kilmarnock', url: 'https://rbjoinery.com', image: '/Portfolio/live/rb-joinery.webp', leads: 48, visits: 587, caseStudy: '/case-studies/rb-joinery/' },
-  { name: "Christie's Exterior Cleaning", trade: 'Gutter & roof cleaning', place: 'Midlothian', url: 'https://christiegutteringservice.com', image: '/Portfolio/live/christies.webp', leads: 42, visits: 149, caseStudy: '/case-studies/christies-exterior-cleaning/' },
-  { name: 'Dirty Deeds Ayrshire', trade: 'Exterior cleaning', place: 'Ayrshire', url: 'https://dirtydeedsayrshire.co.uk', image: '', leads: 33, visits: 152 },
-  { name: 'Cutting Edge Landscaping', trade: 'Landscaping', place: 'Perth', url: 'https://cuttingedgelandscapingperth.co.uk', image: '/Portfolio/live/cutting-edge.webp', leads: 24, visits: 160 },
-  { name: 'Remi Roofing Solutions', trade: 'Roofing', place: 'Kilmarnock', url: 'https://remiroofingsolutions.co.uk', image: '/Portfolio/live/remi-roofing.webp', leads: 21, visits: 186 },
-  { name: 'Anderson Roofing & Building', trade: 'Roofing', place: 'Falkirk', url: 'https://anderson-roofing.co.uk', image: '', leads: 18, visits: 128, caseStudy: '/case-studies/anderson-roofing/' },
-  { name: "Craig's Crystal Clean", trade: 'Exterior cleaning', place: 'Irvine', url: 'https://craigscrystalclean.co.uk', image: '', leads: 9, visits: 101 },
+  { name: 'EK Power Washing', cat: 'Exterior cleaning', trade: 'Exterior cleaning', place: 'East Kilbride', url: 'https://ekpowerwashing.co.uk', image: '/Portfolio/live/ek-power-washing.webp', leads: 51, visits: 157, caseStudy: '/case-studies/ek-power-washing/' },
+  { name: 'RB Joinery', cat: 'Joinery', trade: 'Joinery', place: 'Kilmarnock', url: 'https://rbjoinery.com', image: '/Portfolio/live/rb-joinery.webp', leads: 48, visits: 587, caseStudy: '/case-studies/rb-joinery/' },
+  { name: "Christie's Exterior Cleaning", cat: 'Exterior cleaning', trade: 'Gutter & roof cleaning', place: 'Midlothian', url: 'https://christiegutteringservice.com', image: '/Portfolio/live/christies.webp', leads: 42, visits: 149, caseStudy: '/case-studies/christies-exterior-cleaning/' },
+  { name: 'Dirty Deeds Ayrshire', cat: 'Exterior cleaning', trade: 'Exterior cleaning', place: 'Ayrshire', url: 'https://dirtydeedsayrshire.co.uk', image: '', leads: 33, visits: 152 },
+  { name: 'Cutting Edge Landscaping', cat: 'Landscaping', trade: 'Landscaping', place: 'Perth', url: 'https://cuttingedgelandscapingperth.co.uk', image: '/Portfolio/live/cutting-edge.webp', leads: 24, visits: 160 },
+  { name: 'Remi Roofing Solutions', cat: 'Roofing', trade: 'Roofing', place: 'Kilmarnock', url: 'https://remiroofingsolutions.co.uk', image: '/Portfolio/live/remi-roofing.webp', leads: 21, visits: 186 },
+  { name: 'Anderson Roofing & Building', cat: 'Roofing', trade: 'Roofing', place: 'Falkirk', url: 'https://anderson-roofing.co.uk', image: '', leads: 18, visits: 128, caseStudy: '/case-studies/anderson-roofing/' },
+  { name: "Craig's Crystal Clean", cat: 'Exterior cleaning', trade: 'Exterior cleaning', place: 'Irvine', url: 'https://craigscrystalclean.co.uk', image: '', leads: 9, visits: 101 },
 ];
 
 export const work = [
@@ -44,31 +46,31 @@ export const work = [
 
 export const caseStudies = [
   {
-    slug: 'jimbos-exterior-cleaning', name: "Jimbo's Exterior Cleaning", place: 'Irvine, Ayrshire',
+    slug: 'jimbos-exterior-cleaning', cat: 'Exterior cleaning', name: "Jimbo's Exterior Cleaning", place: 'Irvine, Ayrshire',
     title: '#1 On Google, Getting 2–3 Jobs A Week.',
     text: 'A website and local SEO that put Jimbo\'s at the top of Google Maps when people in Irvine search for a cleaner.',
     image: '/case-studies/jimbos-rank-map.png', video: '/video/jimbos-testimonial.mp4', poster: '/video/jimbos-testimonial-poster.jpg', leadsFor: "Jimbo's Cleaning", leadsOnCard: true, stats: [['#1', 'On Google Maps for gutter cleaning']],
   },
   {
-    slug: 'ek-power-washing', name: 'EK Power Washing', place: 'East Kilbride, South Lanarkshire',
+    slug: 'ek-power-washing', cat: 'Exterior cleaning', name: 'EK Power Washing', place: 'East Kilbride, South Lanarkshire',
     title: '32 Enquiries In 7 Weeks From A New Website.',
     text: 'A new website and local SEO for an East Kilbride exterior cleaner, with every form, call and text tracked.',
     image: '/case-studies/ek-power-washing-mappack.webp', leadsFor: 'EK Power Washing', stats: [['32', 'Enquiries in 7 weeks'], ['#1', 'On Google Maps for artificial grass cleaning']],
   },
   {
-    slug: 'rb-joinery', name: 'RB Joinery', place: 'Kilmarnock, Ayrshire',
+    slug: 'rb-joinery', cat: 'Joinery', name: 'RB Joinery', place: 'Kilmarnock, Ayrshire',
     title: '#1 For "Joiner Near Me" Across Kilmarnock In 3 Months.',
     text: 'A joinery business that went from invisible on Google Maps to ranking across the whole local area.',
     image: '/case-studies/rbjoinery-rankmap-after.png', stats: [['5x', 'More visitors from Google'], ['#1', 'Joiner near me']],
   },
   {
-    slug: 'christies-exterior-cleaning', name: "Christie's Exterior Cleaning", place: 'Mayfield, Midlothian',
+    slug: 'christies-exterior-cleaning', cat: 'Exterior cleaning', name: "Christie's Exterior Cleaning", place: 'Mayfield, Midlothian',
     title: '23 Enquiries In 10 Weeks From A Brand New Site.',
     text: 'Website and local SEO for a Midlothian gutter and roof cleaner, now showing up on Google Maps for gutter cleaning around Mayfield.',
     image: '/Portfolio/live/christies.webp', stats: [['23', 'Enquiries in 10 weeks'], ['+59%', 'More often seen on Google']],
   },
   {
-    slug: 'anderson-roofing', name: 'Anderson Roofing & Building', place: 'Falkirk',
+    slug: 'anderson-roofing', cat: 'Roofing', name: 'Anderson Roofing & Building', place: 'Falkirk',
     title: 'Top 3 On Google Maps For "New Roof" Across Falkirk.',
     text: 'Local SEO for a Falkirk roofer, now showing in the top 3 on Google Maps right across the town for new roofs.',
     image: '/case-studies/anderson-roofing-mappack.webp', stats: [['Top 3', 'On Google Maps across Falkirk'], ['9', 'Enquiries in 2 months']],

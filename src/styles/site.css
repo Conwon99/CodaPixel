@@ -513,3 +513,5 @@ html{scroll-padding-top:84px}
 .cx-pffilter button:hover{border-color:var(--cx-dark)}
 .cx-pffilter button.on{background:var(--cx-dark);border-color:var(--cx-dark);color:#fff}
 .cx-pfcard[hidden]{display:none}
+.cx-cs-row[hidden]{display:none}
+#cs-list .cx-pffilter{margin:0}

@@ -1,21 +1,17 @@
 ---
-import { portfolio } from '../../content/site';
+import { portfolio, tradeCats } from '../../content/site';
+import TradeFilter from './TradeFilter.astro';
 const sites = portfolio.filter((s) => s.image).sort((a, b) => b.leads - a.leads);
-const cat = (t: string) => (/clean/i.test(t) ? 'Exterior cleaning' : t);
-const cats = [...new Set(sites.map((x) => cat(x.trade)))].sort((a, b) => sites.filter((x) => cat(x.trade) === b).length - sites.filter((x) => cat(x.trade) === a).length);
 const fmt = (n: number) => n.toLocaleString('en-GB');
 const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 ---
 <section class="cx-sec" id="our-websites">
   <div class="cx-wrap">
     <div class="cx-head"><div><div class="cx-eb">Our work</div><h2 class="cx-h2">Websites We've Built</h2></div><div class="cx-aside"><p>Some of the sites we've built for trade businesses across Scotland, with the leads and Google visits each one has brought in.</p></div></div>
-    <div class="cx-pffilter" role="group" aria-label="Filter by trade">
-      <button type="button" class="on" data-cat="all" aria-pressed="true">All</button>
-      {cats.map((c) => <button type="button" data-cat={c} aria-pressed="false">{c}</button>)}
-    </div>
+    <TradeFilter target="#our-websites" cats={tradeCats.filter((t) => sites.some((x) => 'cat' in x && x.cat === t))} />
     <div class="cx-pfgrid">
       {sites.map((s) => (
-        <article class="cx-pfcard" data-cat={cat(s.trade)}>
+        <article class="cx-pfcard" data-cat={'cat' in s ? s.cat : 'other'}>
           <a class="cx-pfimg" href={s.url} target="_blank" rel="noopener" aria-label={`Visit ${s.name} website`}>
             <img src={s.image} alt={`${s.name} website`} loading="lazy" width="800" height="450" />
           </a>
@@ -37,13 +33,4 @@ const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-
     <p class="cx-pfnote">Leads are website enquiries and tracked phone calls logged in Leadzap, with spam and duplicates removed. Visits are people who clicked through from Google search, from Search Console. Figures as of December 2026.</p>
   </div>
 </section>
-<script>
-  const f = document.querySelector('.cx-pffilter');
-  f?.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest('button'); if (!b) return;
-    const c = b.dataset.cat;
-    f.querySelectorAll('button').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
-    document.querySelectorAll<HTMLElement>('.cx-pfcard').forEach((card) => { card.hidden = c !== 'all' && card.dataset.cat !== c; });
-  });
-</script>
 <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Websites built by CodaPixel', itemListElement: sites.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: s.url })) })} />

@@ -2,7 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import Section from '../components/site/Section.astro';
 import PageHero from '../components/site/PageHero.astro';
-import { caseStudies, work } from '../content/site';
+import { caseStudies, work, tradeCats } from '../content/site';
+import TradeFilter from '../components/site/TradeFilter.astro';
 import { getLeadStats } from '../lib/leadStats';
 const st = await getLeadStats();
 const cardStats = (c: (typeof caseStudies)[number]) => {
@@ -14,10 +15,11 @@ const img = (slug: string, fallback: string) => work.find((w) => w.href === `/ca
 ---
 <Layout title="SEO Case Studies | Real Results | CodaPixel" description="Real results for Scottish trade businesses: #1 Google rankings, organic traffic growth and leads tracked in Leadzap." canonical="/case-studies/" ogImage="/case-studies/jimbos-gsc-graph.png">
   <PageHero title="Real Results For Real Local Businesses" hl="Real Results" lead="Search Console data, rankings and lead counts from the businesses we work with." crumbs={[{ label: 'Results' }]} />
-  <section class="cx-sec">
+  <section class="cx-sec" id="cs-list">
     <div class="cx-wrap" style="display:grid;gap:56px">
+      <TradeFilter target="#cs-list" cats={tradeCats.filter((t) => caseStudies.some((c) => 'cat' in c && c.cat === t))} />
       {caseStudies.map((c) => (
-        <article class="cx-cs-row">
+        <article class="cx-cs-row" data-cat={'cat' in c ? c.cat : 'other'}>
           {c.video ? <div class="cx-cs-img cx-cs-img--video"><video src={c.video} poster={c.poster} controls playsinline preload="none" aria-label={`${c.name} client testimonial`}></video></div> : <a class="cx-cs-img" href={`/case-studies/${c.slug}/`}>{(img(c.slug, c.image)) ? <img src={img(c.slug, c.image)} alt={`${c.name} website`} loading="lazy" width="1150" height="647" /> : <span>SEO audit</span>}</a>}
           <div class="cx-cs-copy">
             <small>Case Study - {c.name} · {c.place}</small>
