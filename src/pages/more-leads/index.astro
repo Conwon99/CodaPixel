@@ -1,0 +1,184 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import MetaPixel from '../../components/site/MetaPixel.astro';
+import { reviews, GOOGLE_REVIEWS_URL } from '../../content/site';
+import { BOOKING_URL, CALL_TIMES, DAYS_SHOWN, BLOCKED_DATES, jimboMonths, results, included, funnelFaqs } from '../../content/funnel';
+import '../../styles/funnel.css';
+
+const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const max = Math.max(...jimboMonths.map(([, n]) => n));
+const picked = ['Jim Catterson', 'William McCarroll', 'Dirty Deeds'].map((n) => reviews.find((r) => r.name === n)!);
+const isCalendly = BOOKING_URL.includes('calendly.com');
+const embed = !BOOKING_URL ? '' : BOOKING_URL + (BOOKING_URL.includes('?') ? '&' : '?') + (isCalendly ? 'embed_type=Inline&embed_domain=codapixel.com&hide_gdpr_banner=1' : 'gv=true');
+---
+<Layout title="Get More Local Leads From Google | CodaPixel" description="See how Jimbo's Exterior Cleaning got 150+ enquiries through his website, then book a call about doing the same for your trade." canonical="/more-leads/" robots="noindex, follow" bare>
+  <header class="fn-top">
+    <div class="cx-wrap">
+      <span class="cx-logo"><img src="/brand/logo-white.png" alt="" width="24" height="29" />CodaPixel</span>
+      <span class="fn-rate"><span class="cx-stars" aria-hidden="true">★★★★★</span> 5.0 on Google</span>
+      <a class="cx-btn fn-topcta" href="#book">Book a call <span class="cx-ab" set:html={arrow} /></a>
+    </div>
+  </header>
+
+  <section class="cx-dark fn-hero">
+    <div class="cx-wrap">
+      <h1>Jimbo's got <span class="cx-hl">150+ enquiries</span> through his website. Want the same for your trade?</h1>
+      <p class="fn-lead">He's an exterior cleaner in Irvine, and he now books 2–3 jobs a week from Google. Watch how it works, then pick a time to talk.</p>
+      <div class="fn-video">
+        <video id="fn-vsl" src="/video/more-leads-vsl.mp4" poster="/video/more-leads-vsl-poster.jpg" playsinline preload="none" width="900" height="620" aria-label="Connor from CodaPixel explains how local trades get leads from Google"></video>
+        <button type="button" id="fn-play" aria-label="Play video"><span class="fn-tri" aria-hidden="true"></span><span>Play, under 4 minutes</span></button>
+      </div>
+      <a class="cx-btn fn-cta" href="#book">Book a call <span class="cx-ab" set:html={arrow} /></a>
+    </div>
+  </section>
+
+  <section class="cx-sec fn-book" id="book">
+    <div class="cx-wrap">
+      <div class="fn-bookhead">
+        <h2 class="cx-h2">Pick a time that suits you</h2>
+        <p>A free call with Connor. If someone else helps you decide, pick a time they can join too.</p>
+      </div>
+      {embed ? (
+        <iframe class="fn-cal" src={embed} title="Choose a time for your call" loading="lazy"></iframe>
+      ) : (
+        <form class="fn-form" id="fn-form" novalidate>
+          <input class="cx-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <fieldset><legend>Day</legend><div class="fn-days" id="fn-days"></div></fieldset>
+          <fieldset><legend>Time</legend><div class="fn-times" id="fn-times"></div></fieldset>
+          <div class="fn-fields">
+            <label>Name<input name="name" required autocomplete="name" /></label>
+            <label>Mobile<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ ()\-]{10,}" /></label>
+            <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+            <label>Your trade<input name="trade" required placeholder="e.g. roofer" /></label>
+            <label>Town you work in<input name="town" required autocomplete="address-level2" /></label>
+            <label>Could you take on 5+ extra jobs a month?<select name="capacity" required><option value="">Choose one</option><option>Yes</option><option>Not right now</option></select></label>
+          </div>
+          <p class="cx-msg" id="fn-msg" role="status" aria-live="polite"></p>
+          <button class="cx-btn" type="submit" id="fn-submit"><span id="fn-label">Book my call</span> <span class="cx-ab" set:html={arrow} /></button>
+          <p class="fn-small">Connor will text you to confirm. We only use your details to arrange the call. <a href="/privacy/">Privacy</a></p>
+        </form>
+      )}
+    </div>
+  </section>
+
+  <section class="cx-sec cx-whitebg">
+    <div class="cx-wrap fn-jimbo">
+      <figure class="fn-jv"><video src="/video/jimbos-testimonial.mp4" poster="/video/jimbos-testimonial-poster.jpg" controls playsinline preload="none" aria-label="Jimbo's Exterior Cleaning testimonial"></video></figure>
+      <div>
+        <h2 class="cx-h2">What Jimbo's got</h2>
+        <blockquote class="fn-quote"><p>“This guy has done wonders for my business this year”</p><cite>Jimbo's Exterior Cleaning, on Facebook</cite></blockquote>
+        <div class="fn-chart" role="img" aria-label={`Website enquiries per month: ${jimboMonths.map(([m, n]) => `${m} ${n}`).join(', ')}`}>
+          {jimboMonths.map(([m, n]) => <div class="fn-col"><b>{n}</b><i style={`height:${Math.max(2, (n / max) * 150)}px`}></i><span>{m}</span></div>)}
+        </div>
+        <p class="fn-small">Website enquiries per month, September 2025 to November 2026. Spam removed.</p>
+      </div>
+    </div>
+    <div class="cx-wrap fn-map">
+      <img src="/case-studies/jimbos-mappack.webp" alt="Map of Irvine with Jimbo's in first place at every point checked" loading="lazy" />
+      <div><h3>First on Google Maps across Irvine</h3><p>Each dot is a spot in the town where we searched "gutter cleaning". The number is where Jimbo's came up. Every one is a 1.</p></div>
+    </div>
+  </section>
+
+  <section class="cx-sec">
+    <div class="cx-wrap">
+      <h2 class="cx-h2 fn-h">It's not just Jimbo's</h2>
+      <div class="cx-g3">
+        {results.map((r) => <article class="fn-res"><img src={r.image} alt={`${r.name} website`} loading="lazy" width="600" height="338" /><div><b>{r.n}</b><span>{r.label}</span><h3>{r.name}</h3><small>{r.trade}</small></div></article>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="cx-sec cx-dark">
+    <div class="cx-wrap">
+      <h2 class="cx-h2 fn-h">What we do for you</h2>
+      <div class="fn-inc">{included.map((v) => <div><h3>{v.title}</h3><p>{v.text}</p></div>)}</div>
+      <div class="fn-offer">
+        <div><h2>No leads? I work for free.</h2><p>Connor will go through exactly how that works on the call.</p></div>
+        <div class="fn-price"><b>£250</b><span>a month, no long contract</span></div>
+        <a class="cx-btn" href="#book">Book a call <span class="cx-ab" set:html={arrow} /></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cx-sec cx-whitebg">
+    <div class="cx-wrap">
+      <h2 class="cx-h2 fn-h">Rated 5.0 on Google</h2>
+      <div class="fn-revs">{picked.map((r) => <figure><div class="cx-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“{r.text}”</blockquote><figcaption>{r.name}</figcaption></figure>)}</div>
+      <p class="fn-small"><a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener">Read all 12 reviews on Google</a></p>
+    </div>
+  </section>
+
+  <section class="cx-sec">
+    <div class="cx-wrap fn-faq">
+      <h2 class="cx-h2">Common questions</h2>
+      <div>{funnelFaqs.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
+    </div>
+  </section>
+
+  <section class="cx-dark fn-last">
+    <div class="cx-wrap">
+      <h2>Want to be the one they find first?</h2>
+      <a class="cx-btn" href="#book">Book a call <span class="cx-ab" set:html={arrow} /></a>
+      <p>© {new Date().getFullYear()} CodaPixel, Ayrshire · <a href="/privacy/">Privacy</a> · <a href="tel:+447792145328">07792 145328</a></p>
+    </div>
+  </section>
+
+  <div class="fn-sticky" id="fn-sticky"><a class="cx-btn" href="#book">Book a call <span class="cx-ab" set:html={arrow} /></a></div>
+  <MetaPixel slot="end" />
+</Layout>
+
+<script is:inline define:vars={{ CALL_TIMES, DAYS_SHOWN, BLOCKED_DATES }}>
+{
+  const track = (n, p) => { try { window.gtag && window.gtag('event', n, { page: 'more-leads', ...p }); } catch (e) {} };
+
+  // Video
+  const v = document.getElementById('fn-vsl'), pb = document.getElementById('fn-play');
+  pb.addEventListener('click', () => { pb.hidden = true; v.controls = true; v.play(); v.focus(); track('vsl_play'); });
+  const seen = {};
+  v.addEventListener('timeupdate', () => { [25, 50, 75, 95].forEach((q) => { if (!seen[q] && v.currentTime / v.duration * 100 >= q) { seen[q] = 1; track('vsl_progress', { percent: q }); } }); });
+  document.querySelectorAll('a[href="#book"]').forEach((a) => a.addEventListener('click', () => track('book_call_click')));
+
+  // Mobile sticky button: hidden while the hero or booking section is on screen
+  const st = document.getElementById('fn-sticky'), on = new Set();
+  const io = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? on.add(e.target) : on.delete(e.target))); st.classList.toggle('show', !on.size); });
+  document.querySelectorAll('.fn-hero, .fn-book, .fn-last').forEach((e) => io.observe(e));
+
+  // Calendly tells the page when a call is booked
+  window.addEventListener('message', (e) => {
+    if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled') { sessionStorage.setItem('fnBooked', JSON.stringify({ live: true })); location.href = '/more-leads/booked/'; }
+  });
+
+  // Built-in day and time picker
+  const f = document.getElementById('fn-form');
+  if (f) {
+    const days = document.getElementById('fn-days'), times = document.getElementById('fn-times'), msg = document.getElementById('fn-msg'), btn = document.getElementById('fn-submit'), lab = document.getElementById('fn-label');
+    const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const fmt = (d, o) => d.toLocaleDateString('en-GB', o);
+    const list = [], d = new Date(); d.setHours(12, 0, 0, 0);
+    while (list.length < DAYS_SHOWN) { d.setDate(d.getDate() + 1); if (d.getDay() % 6 && !BLOCKED_DATES.includes(iso(d))) list.push(new Date(d)); }
+    const radio = (name, value, html) => `<label class="fn-opt"><input type="radio" name="${name}" value="${value}" required /><span>${html}</span></label>`;
+    days.innerHTML = list.map((x) => radio('day', fmt(x, { weekday: 'long', day: 'numeric', month: 'long' }), `<small>${fmt(x, { weekday: 'short' })}</small><b>${x.getDate()}</b><small>${fmt(x, { month: 'short' })}</small>`)).join('');
+    times.innerHTML = CALL_TIMES.map((t) => radio('time', t, t)).join('');
+    const val = (n) => (f.querySelector(`[name="${n}"]:checked`) || {}).value;
+    f.addEventListener('change', () => { const a = val('day'), b = val('time'); if (a && b) lab.textContent = `Book ${a.split(' ')[0]} at ${b}`; });
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (f._gotcha.value) return;
+      const err = (t) => { msg.dataset.state = 'error'; msg.textContent = t; };
+      if (!val('day') || !val('time')) { err('Please pick a day and a time.'); days.scrollIntoView({ block: 'center' }); return; }
+      if (!f.checkValidity()) { err('Please fill in every box so we can call you.'); f.reportValidity(); return; }
+      btn.disabled = true; msg.dataset.state = ''; msg.textContent = 'Booking…';
+      const x = Object.fromEntries(new FormData(f)); delete x._gotcha;
+      const q = new URLSearchParams(location.search), utm = {};
+      ['utm_source', 'utm_campaign', 'utm_content'].forEach((k) => { if (q.get(k)) utm[k] = q.get(k); });
+      try {
+        // websiteUrl lets the twilio-webhook handler match this lead to CodaPixel in LeadTrackerCRM.
+        const r = await fetch('https://formspree.io/f/mvzzolqp', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ name: x.name, phone: x.phone, email: x.email, message: `CALL REQUEST: ${x.day}, ${x.time}. Trade: ${x.trade}. Town: ${x.town}. Can take 5+ extra jobs a month: ${x.capacity}.`, _subject: `Call request: ${x.name}, ${x.day} ${x.time}`, ...utm, websiteUrl: 'https://codapixel.com', pageUrl: location.origin + location.pathname }) });
+        if (!r.ok) throw new Error('failed');
+        try { sessionStorage.setItem('fnBooked', JSON.stringify({ day: x.day, time: x.time })); } catch (e2) {}
+        location.href = '/more-leads/booked/';
+      } catch (e3) { btn.disabled = false; err('That didn\'t send. Please try again, or call or text 07792 145328.'); }
+    });
+  }
+}
+</script>

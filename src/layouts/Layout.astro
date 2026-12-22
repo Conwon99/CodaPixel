@@ -8,9 +8,11 @@ interface Props {
   canonical?: string;
   ogImage?: string;
   robots?: string;
+  /** Ad landing pages: no site header, footer, WhatsApp bubble or chat widget. */
+  bare?: boolean;
 }
 
-const { title, description = "Web design and SEO that generate clients. Fast websites, lead-focused design, Google Business Profile optimization, and transparent analytics.", canonical, ogImage = "/brand/og-codapixel.jpg", robots = "index, follow" } = Astro.props;
+const { title, description = "Web design and SEO that generate clients. Fast websites, lead-focused design, Google Business Profile optimization, and transparent analytics.", canonical, ogImage = "/brand/og-codapixel.jpg", robots = "index, follow", bare = false } = Astro.props;
 const currentUrl = canonical || Astro.url.pathname;
 const SITE = 'https://codapixel.com';
 const cleanPath = currentUrl === '/' ? '/' : currentUrl.replace(/\/+$/, '') + '/';
@@ -178,11 +180,11 @@ const isHome = cleanPath === '/';
   </head>
 
   <body class="cx">
-    <SiteHeader />
+    {!bare && <SiteHeader />}
     <main>
       <slot />
     </main>
-    <SiteFooter />
+    {!bare && <SiteFooter />}
     <script is:inline>
       // Netlify's deploy-preview toolbar is blocked by our CSP and shows as a blank bar. Remove it on preview hosts only.
       if (location.hostname.endsWith('netlify.app')) {
@@ -191,6 +193,8 @@ const isHome = cleanPath === '/';
         kill();
       }
     </script>
+    {!bare && (
+      <Fragment>
     <a class="cx-wa" href="https://wa.me/447792145328" aria-label="Message us on WhatsApp" onclick="try{window.gtag&&gtag('event','whatsapp_click',{event_category:'CTA',location:'sticky'})}catch(e){}"><img src="/whatsapp.svg" alt="" width="28" height="28" /><span>WhatsApp us</span></a>
 
     <!-- Tawk.to chat widget -->
@@ -206,6 +210,9 @@ const isHome = cleanPath === '/';
         s0.parentNode.insertBefore(s1, s0);
       })();
     </script>
+      </Fragment>
+    )}
+    <slot name="end" />
   </body>
 </html>
 

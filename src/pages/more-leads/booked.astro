@@ -1,0 +1,37 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import MetaPixel from '../../components/site/MetaPixel.astro';
+import '../../styles/funnel.css';
+---
+<Layout title="Your Call | CodaPixel" description="What happens next." canonical="/more-leads/booked/" robots="noindex, nofollow" bare>
+  <header class="fn-top"><div class="cx-wrap"><span class="cx-logo"><img src="/brand/logo-white.png" alt="" width="24" height="29" />CodaPixel</span></div></header>
+  <section class="cx-dark fn-done">
+    <div class="cx-wrap">
+      <h1 id="bk-h">Thanks, we've got your request</h1>
+      <p class="fn-lead" id="bk-p">Connor will text you to confirm the time.</p>
+      <h2>Before the call</h2>
+      <ul>
+        <li>If a business partner or your other half helps you decide, ask them to join.</li>
+        <li>Think about which jobs you want more of, and which towns you want them in.</li>
+        <li>Have your website and Google profile handy, if you've got them.</li>
+      </ul>
+      <p>Need to change the time? Call or text <a href="tel:+447792145328">07792 145328</a>.</p>
+      <h2>While you wait, hear from Jimbo's</h2>
+      <video src="/video/jimbos-testimonial.mp4" poster="/video/jimbos-testimonial-poster.jpg" controls playsinline preload="none"></video>
+    </div>
+  </section>
+  <MetaPixel slot="end" />
+</Layout>
+<script is:inline>
+{
+  let b = null;
+  try { b = JSON.parse(sessionStorage.getItem('fnBooked')); sessionStorage.removeItem('fnBooked'); } catch (e) {}
+  if (b) {
+    if (b.live) { document.getElementById('bk-h').textContent = 'Your call is booked'; document.getElementById('bk-p').textContent = 'Check your email for the details.'; }
+    else document.getElementById('bk-p').textContent = `You asked for ${b.day} at ${b.time}. Connor will text you to confirm.`;
+    // Count the conversion once, only after a real booking
+    window.gtag && window.gtag('event', 'call_booked', { page: 'more-leads' });
+    window.addEventListener('load', () => window.fbq && window.fbq('track', 'Schedule'));
+  }
+}
+</script>
