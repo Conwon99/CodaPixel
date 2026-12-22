@@ -37,10 +37,11 @@ const embed = !BOOKING_URL ? '' : BOOKING_URL + (BOOKING_URL.includes('?') ? '&'
       <div>
         <h2 class="cx-h2">What Jimbo's got</h2>
         <blockquote class="fn-quote"><p>“This guy has done wonders for my business this year”</p><cite>Jimbo's Exterior Cleaning, on Facebook</cite></blockquote>
-        <div class="fn-chart" role="img" aria-label={`Website enquiries per month: ${jimboMonths.map(([m, n]) => `${m} ${n}`).join(', ')}`}>
+        <div class="fn-ctitle"><h3><span>{jimboMonths.reduce((t, [, n]) => t + n, 0)} leads</span> in {jimboMonths.length} months</h3><p>Number of leads each month</p></div>
+        <div class="fn-chart" role="img" aria-label={`Leads per month: ${jimboMonths.map(([m, n]) => `${m} ${n}`).join(', ')}`}>
           {jimboMonths.map(([m, n]) => <div class="fn-col"><b>{n}</b><i style={`height:${Math.max(2, (n / max) * 150)}px`}></i><span>{m}</span></div>)}
         </div>
-        <p class="fn-small">Website enquiries per month, March to November 2026. Spam removed.</p>
+        <p class="fn-small">Leads are website enquiries, March to November 2026. Spam removed.</p>
       </div>
     </div>
     <div class="cx-wrap fn-map">

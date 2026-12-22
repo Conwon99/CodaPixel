@@ -58,9 +58,13 @@
 .fn-quote{margin:20px 0 32px}
 .cx .fn-quote p{font-size:clamp(20px,2.2vw,26px);line-height:1.35;font-weight:500;color:var(--cx-ink)}
 .fn-quote cite{display:block;font-style:normal;font-size:15px;color:#5b6266;margin-top:8px}
+.fn-ctitle{margin-bottom:22px}
+.cx .fn-ctitle h3{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.03em;font-weight:700;color:var(--cx-ink)}
+.fn-ctitle h3 span{color:var(--cx-accent-d)}
+.cx .fn-ctitle p{margin-top:8px;font-size:18px;font-weight:600;color:var(--cx-ink)}
 .fn-chart{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(2px,.7vw,8px);align-items:end}
 .fn-col{display:grid;justify-items:center;gap:5px;font-size:12px;color:#5b6266}
-.fn-col b{font-size:14px;color:var(--cx-ink)}
+.fn-col b{font-size:clamp(17px,1.8vw,22px);font-weight:700;color:var(--cx-ink)}
 .fn-col i{display:block;width:100%;background:var(--cx-accent);border-radius:4px 4px 0 0}
 .fn-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(48px,6vw,80px)}
 .fn-map img{width:100%;height:auto;border-radius:18px;border:1px solid var(--cx-light)}
