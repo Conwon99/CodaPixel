@@ -75,9 +75,24 @@
 .cx .fn-res h3{font-size:18px;margin-top:16px;color:var(--cx-ink)}
 .fn-res small{font-size:14px;color:#5b6266}
 
-.fn-inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
-.cx .fn-inc h3{font-size:21px;letter-spacing:-.02em}
-.cx .fn-inc p{margin-top:10px;color:#c9cdce}
+.fn-inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fn-inc article{display:flex;flex-direction:column;background:#111819;border:1px solid var(--cx-line);border-radius:20px;padding:26px}
+.fn-ico{width:56px;height:56px;border-radius:16px;background:var(--cx-accent-d);color:#fff;display:grid;place-items:center;margin-bottom:20px}
+.fn-ico svg{width:30px;height:30px}
+.cx .fn-inc h3{font-size:22px;letter-spacing:-.02em}
+.cx .fn-inc p{margin:10px 0 24px;color:#c9cdce}
+.fn-demo{margin-top:auto;min-height:190px;background:#F4F5F2;color:var(--cx-ink);border-radius:14px;padding:16px;display:grid;align-content:center;gap:10px;font-size:15px;line-height:1.4}
+.fn-demo svg{width:18px;height:18px;flex:none}
+.fn-bar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #d9dcd6;border-radius:99px;padding:7px 14px}
+.fn-hit{display:flex;align-items:center;gap:10px;padding:0 6px}
+.fn-hit b{width:24px;height:24px;border-radius:50%;background:#c9cdc6;color:#3d4346;display:grid;place-items:center;font-size:13px;flex:none}
+.fn-hit i{height:9px;width:55%;border-radius:9px;background:#d9dcd6}
+.fn-hit:nth-child(2){background:#fff;border:2px solid var(--cx-accent);border-radius:10px;padding:7px 10px;margin:0 -4px;font-weight:600}
+.fn-hit:nth-child(2) b{background:var(--cx-accent-d);color:#fff}
+.fn-msg{justify-self:end;max-width:92%;background:var(--cx-accent-d);color:#fff;border-radius:16px 16px 4px 16px;padding:10px 14px}
+.fn-rev,.fn-miss{justify-self:start;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #d9dcd6;border-radius:12px;padding:8px 12px;font-weight:600}
+.fn-rev .cx-stars{color:#b45309}
+.fn-miss svg{color:#b91c1c}
 .fn-offer{margin-top:clamp(40px,5vw,64px);background:var(--cx-accent-d);border-radius:22px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px 40px;align-items:center}
 .cx .fn-offer h2{font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:-.03em}
 .cx .fn-offer p{margin-top:10px}

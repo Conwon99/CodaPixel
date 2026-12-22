@@ -91,7 +91,37 @@ const embed = !BOOKING_URL ? '' : BOOKING_URL + (BOOKING_URL.includes('?') ? '&'
   <section class="cx-sec cx-dark">
     <div class="cx-wrap">
       <h2 class="cx-h2 fn-h">What we do for you</h2>
-      <div class="fn-inc">{included.map((v) => <div><h3>{v.title}</h3><p>{v.text}</p></div>)}</div>
+      <div class="fn-inc">
+        <article>
+          <span class="fn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.500"/></svg></span>
+          <h3>{included[0].title}</h3>
+          <p>{included[0].text}</p>
+          <div class="fn-demo fn-demo-s" aria-hidden="true">
+            <div class="fn-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg>roofer near me</div>
+            <div class="fn-hit"><b>1</b><span>Your business</span></div>
+            <div class="fn-hit fn-dim"><b>2</b><i></i></div>
+            <div class="fn-hit fn-dim"><b>3</b><i></i></div>
+          </div>
+        </article>
+        <article>
+          <span class="fn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg></span>
+          <h3>{included[1].title}</h3>
+          <p>{included[1].text}</p>
+          <div class="fn-demo" aria-hidden="true">
+            <div class="fn-msg">Thanks for choosing us! Would you mind leaving a quick Google review?</div>
+            <div class="fn-rev"><span class="cx-stars">★★★★★</span>New review</div>
+          </div>
+        </article>
+        <article>
+          <span class="fn-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.500a7.500 7.500 0 0 1-11 6.600L4 19.500l1.400-4.600A7.500 7.500 0 1 1 20 11.500z"/><path d="M9 11.500h.01M12.500 11.500h.01M16 11.500h.01"/></svg></span>
+          <h3>{included[2].title}</h3>
+          <p>{included[2].text}</p>
+          <div class="fn-demo" aria-hidden="true">
+            <div class="fn-miss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l7 7 9-9M4 13V7h6"/></svg>Missed call</div>
+            <div class="fn-msg">Sorry I missed you, I'm on a job. What do you need done?</div>
+          </div>
+        </article>
+      </div>
       <div class="fn-offer">
         <div><h2>No leads? I work for free.</h2><p>Connor will go through exactly how that works on the call.</p></div>
         <div class="fn-price"><b>£250</b><span>a month, no long contract</span></div>
