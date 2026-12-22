@@ -25,15 +25,18 @@ export const results = [
   { name: "Christie's Exterior Cleaning", trade: 'Gutter and roof cleaning, Midlothian', image: '/Portfolio/live/christies.webp', n: '47', label: 'enquiries since mid-September' },
 ];
 
-export const included = [
-  { title: 'A website that gets found', text: 'Built around your trade and your towns, so you show up on Google and in AI search. Directory listings included.' },
-  { title: 'More Google reviews', text: 'An automated system asks your customers for a review, so your rating keeps growing.' },
-  { title: 'Missed-call text back', text: "If you can't pick up, the caller gets a text straight away, so the job doesn't go to the next firm." },
-];
-
 export const funnelFaqs = [
   ['How long does it take?', "It takes months, not days. Jimbo's had 9 enquiries in his first six months, then 137 in the nine months after that. Other clients have moved faster."],
   ['What does it cost?', '£250 a month. That covers the website, hosting, local SEO, reviews, lead tracking and a monthly report. No long contract.'],
   ['I already have a website. Can you still help?', "Yes. We'll look at it on the call and tell you whether it's worth keeping or quicker to rebuild."],
   ['What happens on the call?', "We look at who's showing up on Google for your trade in your area, where you sit, and what it would take to get you there."],
+];
+
+// Real screenshots of CodaPixel's Google reviews, taken 22 Dec 2026.
+export const reviewShots = [
+  { src: '/reviews/dirty-deeds.webp', w: 900, h: 694, alt: "Five star Google review from Dirty Deeds: Since partnering with them, I've been receiving upwards of 10+ extra leads per week directly through my website." },
+  { src: '/reviews/double-o-detailing.webp', w: 900, h: 694, alt: "Five star Google review from Double-O Detailing: Thorough and professional throughout the entire process, and has a multitude of knowledge when it comes to web design and SEO." },
+  { src: '/reviews/jim-catterson.webp', w: 900, h: 785, alt: "Five star Google review from Jim Catterson: Absolutely brilliant experience from start to finish." },
+  { src: '/reviews/andrew-morley.webp', w: 900, h: 500, alt: "Five star Google review from Andrew Morley: I wanted to use someone local instead of a national company, and he's been nothing short of brilliant." },
+  { src: '/reviews/lami-supreme.webp', w: 900, h: 500, alt: "Five star Google review from lami supreme: A very professional website which has created so much more work opportunities for my company." },
 ];
