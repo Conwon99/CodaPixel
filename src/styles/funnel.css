@@ -92,11 +92,9 @@
 .cx .fn-out h3{font-size:clamp(36px,4.2vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin-bottom:20px}
 .fn-out img{display:block;width:100%;max-width:400px;height:auto;margin:0 auto}
 .cx .fn-out p{margin-top:14px;font-size:14px;color:#c9cdce}
-.fn-offer{margin-top:clamp(40px,5vw,64px);background:var(--cx-accent-d);border-radius:22px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px 40px;align-items:center}
+.fn-offer{margin-top:clamp(40px,5vw,64px);background:var(--cx-accent-d);border-radius:22px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center}
 .cx .fn-offer h2{font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:-.03em}
 .cx .fn-offer p{margin-top:10px}
-.fn-price b{display:block;font:600 60px/.9 var(--cx-teko)}
-.fn-price span{font-size:15px}
 .fn-offer .cx-btn{background:var(--cx-dark)}
 
 .fn-revs{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:20px}

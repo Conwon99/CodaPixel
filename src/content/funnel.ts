@@ -27,7 +27,6 @@ export const results = [
 
 export const funnelFaqs = [
   ['How long does it take?', "It takes months, not days. Jimbo's had 9 enquiries in his first six months, then 137 in the nine months after that. Other clients have moved faster."],
-  ['What does it cost?', '£250 a month. That covers the website, hosting, local SEO, reviews, lead tracking and a monthly report. No long contract.'],
   ['I already have a website. Can you still help?', "Yes. We'll look at it on the call and tell you whether it's worth keeping or quicker to rebuild."],
   ['What happens on the call?', "We look at who's showing up on Google for your trade in your area, where you sit, and what it would take to get you there."],
 ];
