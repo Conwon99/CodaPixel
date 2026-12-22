@@ -14,7 +14,7 @@ export const BLOCKED_DATES = ['2026-12-24', '2026-12-25', '2026-12-28', '2026-12
 
 // Jimbo's Leadzap enquiries by month, website forms, spam removed (taken 22 Dec 2026).
 export const jimboMonths: [string, number][] = [
-  ['Sep', 3], ['Oct', 2], ['Nov', 3], ['Dec', 0], ['Jan', 1], ['Feb', 0], ['Mar', 9], ['Apr', 12],
+  ['Mar', 9], ['Apr', 12],
   ['May', 8], ['Jun', 24], ['Jul', 14], ['Aug', 23], ['Sep', 17], ['Oct', 15], ['Nov', 15],
 ];
 
